@@ -33,7 +33,6 @@
       transform: scale(0.95);
     }
 
-    /* 画面切り替え */
     .screen {
       display: none;
       width: 100%;
@@ -45,7 +44,7 @@
       flex-direction: column;
     }
 
-    /* ========== 描画画面 ========== */
+    /* 描画画面 */
     #draw-screen {
       background: radial-gradient(circle at center, #1e293b 0%, #0f172a 100%);
       padding: 12px;
@@ -62,9 +61,7 @@
     }
     .title-area h1 {
       font-size: 1.3rem;
-      background: linear-gradient(90deg, #38bdf8, #818cf8);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
+      color: #38bdf8;
     }
     .top-actions {
       display: flex;
@@ -166,7 +163,7 @@
       bottom: 8px;
       left: 50%;
       transform: translateX(-50%);
-      background: rgba(15, 23, 42, 0.8);
+      background: rgba(15, 23, 42, 0.85);
       padding: 4px 12px;
       border-radius: 20px;
       font-size: 0.78rem;
@@ -228,7 +225,7 @@
       color: #cbd5e1;
     }
 
-    /* ========== バトル画面 ========== */
+    /* バトル画面 */
     #battle-screen {
       background: #090d16;
       touch-action: none;
@@ -341,7 +338,7 @@
       text-shadow: 0 2px 6px #000;
     }
 
-    /* 下部操作ボタン（スキル・回転） */
+    /* 下部操作ボタン */
     .battle-controls {
       position: absolute;
       bottom: 16px;
@@ -386,7 +383,7 @@
       pointer-events: none;
     }
 
-    /* モーダル（ゲームオーバー / エンディング） */
+    /* モーダル */
     .modal-overlay {
       display: none;
       position: fixed;
@@ -432,7 +429,7 @@
 </head>
 <body>
 
-  <!-- ==================== 1. 剣の描画画面 ==================== -->
+  <!-- 1. 剣の描画画面 -->
   <div id="draw-screen" class="screen active">
     <div class="header-bar">
       <div class="title-area">
@@ -441,3 +438,10 @@
       <div class="top-actions">
         <button type="button" class="btn-undo" id="btn-undo">↩ 1画戻す</button>
         <button type="button" class="btn-clear" id="btn-clear">🗑 全消し</button>
+        <button type="button" class="btn-start" id="btn-start">▶ バトル開始</button>
+      </div>
+    </div>
+
+    <div class="toolbar">
+      <div class="tool-group">
+        <span class="tool-label">色:</span>
